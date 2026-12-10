@@ -1,0 +1,77 @@
+{
+  "post_map_r": {
+    "median": 0.7579969297614788,
+    "ci_low": 0.6629172418527984,
+    "ci_high": 0.8232280527689898,
+    "mean": 0.7535103615252121
+  },
+  "post_map_r_spearman_brown": {
+    "median": 0.8623415827835956,
+    "ci_low": 0.7972943249930461,
+    "ci_high": 0.9030445084037062,
+    "mean": 0.8587684661958742
+  },
+  "post_crossval_d_halfB": {
+    "median": -0.8467094383864431,
+    "ci_low": -1.2333204546063745,
+    "ci_high": 0.5083003390575357,
+    "mean": -0.6890418054806553
+  },
+  "post_crossval_same_sign_pct": 98.2,
+  "post_crossval_median_abs_d_halfB": 0.8467094383864431,
+  "post_crossval_peak_in_published_cluster_pct": 88.8,
+  "pre_map_r": {
+    "median": -0.10646103755330588,
+    "ci_low": -0.3566525253871284,
+    "ci_high": 0.08799003472337208,
+    "mean": -0.11374707364717039
+  },
+  "pre_map_r_spearman_brown": {
+    "median": -0.23829118487394785,
+    "ci_low": -1.108741108688915,
+    "ci_high": 0.16174784728138267,
+    "mean": -0.29583423993535807
+  },
+  "pre_crossval_d_halfB": {
+    "median": 0.04653014213626344,
+    "ci_low": -0.47021398040087964,
+    "ci_high": 0.4139935356300616,
+    "mean": 0.024942080683948455
+  },
+  "pre_crossval_same_sign_pct": 39.2,
+  "pre_crossval_median_abs_d_halfB": 0.1644770104003119,
+  "cluster1_363_665ms_contrast_r": {
+    "median": 0.6518146845588194,
+    "ci_low": 0.3040727769898182,
+    "ci_high": 0.8522113191188839,
+    "mean": 0.6330166345004461
+  },
+  "cluster1_363_665ms_contrast_r_spearman_brown": {
+    "median": 0.7892103388198286,
+    "ci_low": 0.4663430312319008,
+    "ci_high": 0.9202095423148948,
+    "mean": 0.7646910215512835
+  },
+  "cluster2_778_1198ms_contrast_r": {
+    "median": 0.662252802426307,
+    "ci_low": 0.3372108413324309,
+    "ci_high": 0.8766433466402543,
+    "mean": 0.6476831147928398
+  },
+  "cluster2_778_1198ms_contrast_r_spearman_brown": {
+    "median": 0.7968135708158048,
+    "ci_low": 0.5043494977784594,
+    "ci_high": 0.9342673788299649,
+    "mean": 0.7762462325270209
+  },
+  "odd_even": {
+    "cluster1_363_665ms": {
+      "r": 0.18596118675938467,
+      "spearman_brown": 0.31360416990967455
+    },
+    "cluster2_778_1198ms": {
+      "r": 0.7495320916780195,
+      "spearman_brown": 0.85683720263642
+    }
+  }
+}
